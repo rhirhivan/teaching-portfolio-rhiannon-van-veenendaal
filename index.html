@@ -7,6 +7,32 @@
 <meta name="description" content="Rhiannon van Veenendaal — a Technologies teaching portfolio and 2027 application to Brisbane Girls Grammar School, featuring classroom projects and formal application documents.">
 <title>Rhiannon van Veenendaal | Technologies Educator</title>
 <link rel="stylesheet" href="style.css">
+
+<style>
+/* Static classroom case study, intentionally not a live coding game. */
+.case-study-layout{display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);gap:7%;align-items:center}
+.case-study-copy h2{margin:22px 0}.case-description{color:#afc0cd;font-size:15px;line-height:1.8;margin:22px 0}
+.case-learning{margin:24px 0;border-top:1px solid #36505b;border-bottom:1px solid #36505b;display:grid;gap:0}
+.case-learning>div{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid #263d49}
+.case-learning>div:last-child{border:0}.case-learning span{font:700 10px/1.5 ui-monospace,Consolas,monospace;color:var(--mint);letter-spacing:.02em}.case-learning strong{font-size:13px;color:#e8f1f5;font-weight:600}
+.case-evidence{border-left:2px solid var(--mint);padding-left:17px;color:#b2c5cf;font-size:13px;line-height:1.75}.case-evidence strong{color:#e6f3ec}
+.case-preview{overflow:hidden;margin:0;border:1px solid #41635d;border-radius:12px;background:linear-gradient(145deg,#142839,#0c1928);box-shadow:0 32px 80px #0007}
+.case-preview .console-bar{font-size:10px}.case-static-label{color:var(--mint);letter-spacing:.12em}
+.case-preview-inner{padding:clamp(18px,3vw,30px)}.case-file{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font:700 10px/1.5 ui-monospace,Consolas,monospace;color:var(--mint);letter-spacing:.07em}
+.case-file-status{color:#9cafbb}.case-preview h3{font-size:clamp(21px,2.1vw,29px);letter-spacing:-.04em;margin:18px 0 10px}.case-hint{font-size:13px;color:#b8c8d1;line-height:1.7;margin:0 0 22px}
+.code-sample{border:1px solid #51606b;border-radius:8px;background:#0b1826;overflow:hidden}.code-sample.corrected{border-color:#3a7d70;background:#102c2a}
+.code-label{display:flex;gap:8px;align-items:center;background:#132333;border-bottom:1px solid #2a414f;padding:11px 13px;font:700 9px/1.4 ui-monospace,Consolas,monospace;letter-spacing:.09em;color:#bacdd6}
+.corrected .code-label{background:#173c37;border-bottom-color:#2a5c53;color:#d7f0e6}.case-dot{height:7px;width:7px;border-radius:50%;display:inline-block}.wrong-dot{background:#ffaf94}.good-dot{background:#97ecc9}
+.code-sample pre{margin:0;padding:19px 10px 20px;overflow-x:auto;color:#e9eff8;font:600 clamp(10px,1.1vw,13px)/1.6 ui-monospace,Consolas,monospace;white-space:pre}
+.code-sample .line-no{color:#738ba2;padding-right:9px}.code-mismatch{color:#ffa48e;border-bottom:1px dashed #ffa48e}.code-fixed{color:#98efd0}
+.case-arrow{display:flex;justify-content:center;align-items:center;gap:11px;height:54px;font-size:22px;color:var(--mint)}.case-arrow span{font:700 9px ui-monospace,Consolas,monospace;color:#a2bcc5;letter-spacing:.1em}
+.case-result{display:flex;gap:13px;align-items:flex-start;margin-top:20px;padding:13px;border:1px solid #345951;background:#15342e;border-radius:8px}.case-tick{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#93eaca;color:#092d24;font-weight:800;flex:none}
+.case-result strong{font-size:13px;color:#e0f4eb}.case-result p{font-size:12px;color:#a5c7bd;line-height:1.6;margin:3px 0 0}
+.case-preview figcaption{padding:12px 21px 16px;border-top:1px solid #27414c;font-size:11px;color:#94aeb9;line-height:1.6}
+@media(max-width:900px){.case-study-layout{grid-template-columns:1fr;gap:30px}.case-preview{width:100%}}
+@media(max-width:650px){.case-file{font-size:9px}.case-preview .console-bar{font-size:8px;padding:0 10px}.code-sample pre{font-size:11px}.case-preview-inner{padding:19px 14px}.case-learning>div{grid-template-columns:98px 1fr;gap:9px}}
+@media print{.case-preview{box-shadow:none;break-inside:avoid}.case-study-layout{grid-template-columns:1fr 1fr;gap:18px}}
+</style>
 <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
@@ -89,16 +115,16 @@
 
   <section class="section section-projects" id="projects" aria-labelledby="projects-title">
     <div class="shell">
-      <div class="section-topline" data-reveal><span class="section-count">02 / SELECTED WORK</span><span>TEACHING THAT STUDENTS CAN INTERACT WITH</span></div>
-      <div class="projects-intro" data-reveal><h2 id="projects-title">Not just teaching technology.<br><span class="serif-italic">Building with it.</span></h2><p>I create my own curriculum software, games and visual resources to make coding, algorithms and digital design more tangible. Here are three examples of that work.</p></div>
+      <div class="section-topline" data-reveal><span class="section-count">02 / SELECTED WORK</span><span>SELECTED RESOURCES / VISUAL SHOWCASE</span></div>
+      <div class="projects-intro" data-reveal><h2 id="projects-title">Not just teaching technology.<br><span class="serif-italic">Building with it.</span></h2><p>I develop curriculum software, visual resources and game-inspired learning activities to make coding, algorithms and digital design more tangible. Here is a selection of the resources and approaches behind my teaching.</p></div>
       <div class="feature-project" data-reveal>
         <div class="feature-browser">
-          <div class="console-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>learning-lab / arcade</span><span class="browser-live">● LIVE PROJECT</span></div>
+          <div class="console-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>learning-lab / arcade</span><span class="browser-live">◉ RESOURCE SCREENSHOT</span></div>
           <div class="browser-image"><img src="assets/arcade.webp" alt="Learning Lab Arcade interface showing Cyber Detective, HTML Kart, Neon Road Trip and HTML Hacker" loading="lazy"></div>
         </div>
-        <div class="feature-copy"><span class="micro-label">FEATURED / 001 / YEAR 10 DIGITAL TECHNOLOGIES</span><h3>Learning Lab<span class="green">.</span></h3><p class="feature-subtitle">Turning HTML lessons into interactive investigations.</p><p>Students explore short, progressively challenging coding missions, identify errors and test solutions. Instead of only reading syntax, they see how code changes what appears on screen.</p>
+        <div class="feature-copy"><span class="micro-label">FEATURED / 001 / YEAR 10 DIGITAL TECHNOLOGIES</span><h3>Learning Lab<span class="green">.</span></h3><p class="feature-subtitle">Turning coding concepts into accessible, visual learning.</p><p>My Learning Lab collection includes HTML detective investigations, coding challenges and scaffolded web-development resources. Each activity is designed to help students connect syntax with what appears on screen, practise debugging and build confidence before working independently.</p>
           <ul class="feature-tags"><li>HTML & CSS</li><li>Debugging</li><li>Accessible scaffolds</li><li>Game-based learning</li></ul>
-          <div class="feature-actions"><a class="btn btn-primary" href="https://github.com/rhirhivan/learning-lab/tree/main/extras" target="_blank" rel="noopener noreferrer">Explore the games <span aria-hidden="true">↗</span></a><a class="text-link" href="#demo">Try a mini challenge <span aria-hidden="true">↘</span></a></div>
+          <div class="feature-actions"><a class="btn btn-primary" href="#case-study">View a teaching example <span aria-hidden="true">↘</span></a><a class="text-link" href="cv.html">My curriculum experience <span aria-hidden="true">↗</span></a></div>
         </div>
       </div>
       <div class="project-duo">
@@ -108,13 +134,33 @@
     </div>
   </section>
 
-  <section class="section section-demo" id="demo" aria-labelledby="demo-title">
-    <div class="shell demo-grid">
-      <div data-reveal><div class="section-count">03 / THE MINI LAB</div><h2 id="demo-title">A tiny example of <span class="serif-italic">how I teach.</span></h2><p class="section-lead">When an abstract idea becomes something you can test, learning feels different. Here's a quick, self-contained example inspired by my HTML Detective activities.</p><div class="demo-note"><span>↗</span><p>Choose the HTML snippet that would make a heading appear correctly. You'll get immediate feedback, just as students do in a practical coding challenge.</p></div></div>
-      <div class="challenge" data-reveal style="--delay:100ms">
-        <div class="console-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>mini-lab / html-detective</span><span>CHALLENGE 01</span></div>
-        <div class="challenge-inner"><div class="challenge-meta"><span class="challenge-dot"></span> FIND THE CORRECT CODE <span class="challenge-progress">01 / 01</span></div><h3>Which snippet creates a heading?</h3><div class="answers" role="group" aria-label="Choose correct HTML heading"><button class="answer" type="button" data-correct="false"><span class="answer-num">A</span><code>&lt;heading&gt;Hello!&lt;/heading&gt;</code><span>↗</span></button><button class="answer" type="button" data-correct="true"><span class="answer-num">B</span><code>&lt;h1&gt;Hello!&lt;/h1&gt;</code><span>↗</span></button><button class="answer" type="button" data-correct="false"><span class="answer-num">C</span><code>&lt;title&gt;Hello!&lt;/title&gt;</code><span>↗</span></button></div><div class="challenge-feedback" id="challenge-feedback" aria-live="polite"><span class="feedback-indicator">○</span><span>Choose an answer to test your thinking.</span></div><div class="challenge-bottom"><span>TRY → OBSERVE → REFLECT</span><button id="reset-challenge" type="button">RESET CHALLENGE ↻</button></div></div>
+  <section class="section section-demo" id="case-study" aria-labelledby="case-study-title">
+    <div class="shell case-study-layout">
+      <div class="case-study-copy" data-reveal>
+        <div class="section-count">03 / A CLASSROOM EXAMPLE</div>
+        <h2 id="case-study-title">Debugging, made <span class="serif-italic">visible.</span></h2>
+        <p class="section-lead">For Year 10 Digital Technologies, I designed HTML Detective investigations to help students recognise errors in website code and understand why their changes work.</p>
+        <p class="case-description">Students move through structured challenges: notice the problem, explain the likely cause, then test and refine a solution. Visual examples and scaffolded instructions support students who are new to coding while giving confident learners opportunities to work independently.</p>
+        <div class="case-learning">
+          <div><span>01 / NOTICE</span><strong>Identify the error</strong></div>
+          <div><span>02 / REASON</span><strong>Explain the structure</strong></div>
+          <div><span>03 / REFINE</span><strong>Apply the correction</strong></div>
+        </div>
+        <p class="case-evidence"><strong>How I check learning:</strong> HTML diagnostic activities, student case reports, teacher observations and independently written website code.</p>
       </div>
+      <figure class="case-preview" data-reveal style="--delay:100ms" aria-label="Illustrative HTML Detective case study">
+        <div class="console-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>html-detective / case-study</span><span class="case-static-label">EXAMPLE</span></div>
+        <div class="case-preview-inner">
+          <div class="case-file"><span>CASE FILE / 01</span><span class="case-file-status">CODE INVESTIGATION</span></div>
+          <h3>Find the missing match.</h3>
+          <p class="case-hint">A heading does not display as intended. Look closely at the opening and closing tags.</p>
+          <div class="code-sample"><span class="code-label"><span class="case-dot wrong-dot"></span> BEFORE / ERROR FOUND</span><pre><code><span class="line-no">01</span> &lt;h1&gt;Why coding matters<span class="code-mismatch">&lt;/h2&gt;</span></code></pre></div>
+          <div class="case-arrow" aria-hidden="true">↓ <span>CHECK THE TAG PAIR</span></div>
+          <div class="code-sample corrected"><span class="code-label"><span class="case-dot good-dot"></span> AFTER / CODE CORRECTED</span><pre><code><span class="line-no">01</span> &lt;h1&gt;Why coding matters<span class="code-fixed">&lt;/h1&gt;</span></code></pre></div>
+          <div class="case-result"><span class="case-tick" aria-hidden="true">✓</span><div><strong>Concept: matching HTML tags</strong><p>Students learn to identify, explain and correct the source of a structural error.</p></div></div>
+        </div>
+        <figcaption>Illustrative example of a debugging concept taught through HTML Detective. This is a visual case study, not a live game.</figcaption>
+      </figure>
     </div>
   </section>
 

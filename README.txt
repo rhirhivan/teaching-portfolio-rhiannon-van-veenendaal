@@ -1,34 +1,42 @@
-RHIANNON VAN VEENENDAAL — BGGS TECHNOLOGIES PORTFOLIO 2027
-===========================================================
+YOUR BGGS WEBSITE — EASY GITHUB UPLOAD GUIDE
 
-OPENING THE PORTFOLIO
-1. Unzip the complete folder.
-2. Open index.html in a modern browser, or upload the whole folder to a static website host.
-3. The homepage uses style.css, main.js and the local assets directory. Keep these alongside index.html.
+DO NOT DELETE YOUR GITHUB REPOSITORY.
 
-APPLICATION PAGES (unchanged in content; subtle page-entry polish added)
-- letter.html                 Letter to the Principal
-- cv.html                     Interactive curriculum vitae
-- qualifications.html         Education and Qualifications
-- work-rights.html            Confirmation of Australian work rights
+1. Download Rhiannon_BGGS_GitHub_Ready_Updated.zip.
+2. On your Mac, double-click the ZIP to unzip it.
+3. Open the extracted folder. You should immediately see:
+   index.html, style.css, main.js, cv.html, letter.html,
+   qualifications.html, work-rights.html, assets/ and PDFs.
+4. Open your existing GitHub repository:
+   https://github.com/rhirhivan/teaching-portfolio-rhiannon-van-veenendaal
+5. Stay on the MAIN repository page, not inside the old
+   Rhiannon_BGGS_Futuristic_Teaching_Portfolio folder.
+6. Click Add file > Upload files.
+7. Go back to Finder and, INSIDE your extracted website folder,
+   press Command + A to select all files and the assets folder.
+8. Drag those selected ITEMS (not the outer folder, not the ZIP)
+   into GitHub's upload box.
+9. When GitHub shows index.html, style.css, main.js, assets/,
+   and other pages, click Commit changes.
+10. Wait a couple of minutes and open:
+    https://rhirhivan.github.io/teaching-portfolio-rhiannon-van-veenendaal/
+    Refresh the page.
 
-PRINTABLE DOCUMENTS (original files preserved)
-- principal-letter.pdf
-- cv-print.pdf
-- qualifications-print.pdf
-- work-rights-confirmation.pdf
+IMPORTANT: index.html and style.css must be visible together at the
+TOP LEVEL of your repository. You should not have to open a folder to
+find them. Your existing GitHub Pages settings (main / root) can stay
+the same.
 
-DEPLOYING THE SITE
-For GitHub Pages, use a new repository with these website files at the root, then enable Pages.
-Keep the Learning Lab source in its separate repository; project links on the website point there.
-The standalone BGGS_Futuristic_Interactive_Preview.html file is intended for viewing in ChatGPT;
-use the full folder/ZIP as the version to publish.
+The old Rhiannon_BGGS_Futuristic_Teaching_Portfolio folder can be
+deleted later AFTER you confirm the new website works. It will remain
+publicly accessible until deleted.
 
-BEFORE GOING PUBLIC
-- Obtain appropriate consent/permission for any student photographs included in the current CV.
-- Check that public display of personal contact information is intentional.
-- Referee information is intentionally not public; supply privately with permission.
-- Check certification descriptions and current qualification progress for submission accuracy.
-- Use the official school application portal to submit the required files; the website complements them.
+PRIVACY CHECK:
+- This site includes your published application materials and contact details.
+- Confirm publishing permission for any identifiable students in photos.
+- Keep referees' phone numbers/emails and passport details off public GitHub.
 
-This is an independent applicant portfolio, not an official school website.
+UPDATE HIGHLIGHTS:
+- Broken playable HTML quiz removed.
+- Learning Lab screenshot and a static HTML Detective case study added.
+- Formal application pages and PDFs retained.

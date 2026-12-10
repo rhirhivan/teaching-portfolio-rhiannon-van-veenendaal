@@ -31,7 +31,7 @@
 #references p.apa,#references .refs p,#references p:has(> a[href^="http"]){text-indent:-1.2em;padding-inline-start:1.2em;overflow-wrap:anywhere}
 .pf-reading-link{display:inline-flex;padding:8px 0;text-decoration:underline;font-size:.95rem}.pf-local{display:flex;flex-wrap:wrap;gap:16px;margin-top:26px}.pf-local a{color:#c6e3df;text-underline-offset:4px}
 [data-filter][aria-pressed=true]{outline:2px solid currentColor;outline-offset:2px}
-@media(max-width:780px){.pf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-index-hero .pf-shell{grid-template-columns:1fr}.pf-index-feature{max-width:570px}.pf-bar .pf-inner{flex-wrap:wrap;gap:8px}.pf-bar .pf-links{width:100%;flex-wrap:wrap}.pf-toggle:not([hidden]){margin-left:auto}.pf-bar .pf-links[hidden]{display:none}}
+@media(max-width:940px){.pf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-index-hero .pf-shell{grid-template-columns:1fr}.pf-index-feature{max-width:570px}.pf-bar .pf-inner{flex-wrap:wrap;gap:8px}.pf-bar .pf-links{width:100%;flex-wrap:wrap}.pf-toggle:not([hidden]){margin-left:auto}.pf-bar .pf-links[hidden]{display:none}}
 @media(max-width:520px){.pf-grid{grid-template-columns:1fr}.pf-card{min-height:0}.pf-series .pf-pager{display:grid}.pf-pager .pf-next{margin:0}.pf-table th,.pf-table td{padding:7px 4px;font-size:14px}.pf-bar .pf-links a{padding:9px 11px}.pf-index-hero .pf-shell{padding-block:35px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.pf-index-feature,.pf-card{transition:none}.pf-index-feature:hover,.pf-card:hover{transform:none}}
 @media print{.pf-bar,.pf-series,.pf-skip,.pf-reading-link,.pf-local{display:none!important}.pf-table{break-inside:avoid}.pf-collection{background:white;color:black}}
@@ -46,3 +46,7 @@ main img[width][height]{max-width:100%}
 .hero h1,.pf-index h1,.pf-bar a{overflow-wrap:anywhere}
 .pf-bar .pf-links a{overflow-wrap:normal}
 .hero-image img[width][height],#pd img[width][height]{height:auto}
+
+/* Direct entry to the three written responses from the homepage. */
+.home-case-links{display:flex;gap:.45rem 1.25rem;flex-wrap:wrap;margin-top:1.3rem;padding-top:.65rem;border-top:1px solid #365259}
+.home-case-links a{display:inline-flex;align-items:center;min-height:44px;color:#d0eee0;font:550 .94rem/1.5 system-ui,sans-serif;text-decoration:underline;text-underline-offset:.22em}

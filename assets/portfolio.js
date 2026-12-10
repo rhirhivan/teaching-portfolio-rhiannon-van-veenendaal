@@ -3,7 +3,7 @@
   const button = document.querySelector('.pf-toggle');
   const links = document.getElementById('portfolio-links');
   if (button && links) {
-    const small = window.matchMedia('(max-width: 780px)');
+    const small = window.matchMedia('(max-width: 940px)');
     const expand = open => {
       button.setAttribute('aria-expanded', String(open));
       links.hidden = small.matches && !open;

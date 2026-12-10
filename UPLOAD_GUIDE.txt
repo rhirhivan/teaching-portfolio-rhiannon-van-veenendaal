@@ -5,7 +5,7 @@ DO NOT DELETE YOUR GITHUB REPOSITORY.
 1. Download Rhiannon_BGGS_GitHub_Ready_Updated.zip.
 2. On your Mac, double-click the ZIP to unzip it.
 3. Open the extracted folder. You should immediately see:
-   index.html, style.css, main.js, cv.html, letter.html,
+   index.html, style.css, main.js, cv.html,
    qualifications.html, work-rights.html, assets/ and PDFs.
 4. Open your existing GitHub repository:
    https://github.com/rhirhivan/teaching-portfolio-rhiannon-van-veenendaal

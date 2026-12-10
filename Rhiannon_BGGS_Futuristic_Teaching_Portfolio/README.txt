@@ -7,13 +7,11 @@ OPENING THE PORTFOLIO
 3. The homepage uses style.css, main.js and the local assets directory. Keep these alongside index.html.
 
 APPLICATION PAGES (unchanged in content; subtle page-entry polish added)
-- letter.html                 Letter to the Principal
 - cv.html                     Interactive curriculum vitae
 - qualifications.html         Education and Qualifications
 - work-rights.html            Confirmation of Australian work rights
 
 PRINTABLE DOCUMENTS (original files preserved)
-- principal-letter.pdf
 - cv-print.pdf
 - qualifications-print.pdf
 - work-rights-confirmation.pdf
